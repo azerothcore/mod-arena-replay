@@ -24,6 +24,7 @@
 #include "ScriptedGossip.h"
 #include "ScriptMgr.h"
 #include "Timer.h"
+#include "WorldConfig.h"
 #include <algorithm>
 #include <bit>
 #include <iomanip>
