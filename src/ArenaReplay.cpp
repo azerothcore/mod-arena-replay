@@ -20,6 +20,7 @@
 #include "ObjectMgr.h"
 #include "Opcodes.h"
 #include "Player.h"
+#include "PlayerMovementMgr.h"
 #include "QueryPackets.h"
 #include "ScriptedGossip.h"
 #include "ScriptMgr.h"
@@ -1667,7 +1668,7 @@ public:
 
     static char const* GetBlockReason(Player const* player)
     {
-        if (player->IsBeingTeleported() || !player->IsInWorld())
+        if (player->GetMovementMgr().IsBeingTeleported() || !player->IsInWorld())
             return "Can't use while being teleported.";
 
         if (!player->FindMap() || player->FindMap()->Instanceable())
